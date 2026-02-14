@@ -1,0 +1,61 @@
+:root {
+	/* Primary color */
+	--primary-color-1: #141b3e;
+	--primary-color-2: #1d2657;
+	--primary-color-3: #29367c;
+	--primary-color-4: #545e96;
+	--primary-color-5: #949bbe;
+	--primary-color-6: #d4d7e5;
+
+	/* Primary background color */
+	--primary-bg-color-1: red: ;
+
+	/* Other */
+	--green-color: #64a759;
+	--blue-color: #66a8e4;
+	--orange-color: #ec9617;
+}
+
+/* Common */
+h1 {
+	font-size: 3.75rem;
+	font-weight: 400;
+	line-height: 5.625rem;
+	letter-spacing: 0.075rem;
+}
+
+h2 {
+	color: #000;
+	font-size: 2.5rem;
+	font-weight: 500;
+	line-height: 3.75rem;
+	letter-spacing: 0.05rem;
+}
+
+h3 {
+	font-size: 2rem;
+	font-weight: 500;
+	line-height: 3rem;
+	letter-spacing: 0.04rem;
+}
+
+h1.bold,
+h2.bold,
+h3.bold {
+	font-weight: 700;
+}
+
+p,
+li,
+span {
+	font-size: 1.5rem;
+	font-weight: 500;
+	line-height: 2.25rem;
+	letter-spacing: 0.03rem;
+}
+
+p.bold,
+li.bold,
+span.bold {
+	font-weight: 700;
+}
